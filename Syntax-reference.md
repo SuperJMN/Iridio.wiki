@@ -38,9 +38,9 @@ else
 {
     <statements>
 }
+```
 
 `condition` should evaluate to a boolean value
-```
 
 ## Function and procedure calls
 
